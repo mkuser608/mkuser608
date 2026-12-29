@@ -9,7 +9,13 @@ I'm Mukesh Kumar Mandal, a founder and software engineer in Ranchi, India. I sta
 <a href="https://1stay.in"><img src="assets/1stay.svg" width="50%" alt="1Stay. Rent rooms, PGs and flats straight from the owner, with no brokerage." /></a><a href="https://wapsyn.com"><img src="assets/wapsyn.svg" width="50%" alt="Wapsyn. WhatsApp, Instagram and Messenger chats in one inbox." /></a>
 <a href="https://mylocalon.com"><img src="assets/mylocalon.svg" width="50%" alt="mylocalon. Open source tunnels that put your localhost on a public HTTPS URL." /></a><a href="https://ipoup.in"><img src="assets/ipoup.svg" width="50%" alt="IPOup. Helps investors in India research and follow new IPOs." /></a>
 
-1Stay is a rental platform for rooms, PGs and flats, and it also runs the building once people move in: owner, staff and tenant apps, KYC through Aadhaar and DigiLocker, automated rent billing, and QR gate entry. It was nominated for Startup Jharkhand's [Rising 25](https://startupjharkhand.org/rising25/).
+1Stay is a rental platform for rooms, PGs and flats across Indian cities. It was nominated for Startup Jharkhand's [Rising 25](https://startupjharkhand.org/rising25/).
+
+## 1Stay PMS for PGs and hostels
+
+<a href="https://pms.1stay.in"><img src="assets/1stay-pms.svg" width="100%" alt="1Stay PMS. Run your PG or hostel from one screen: beds, tenants, rent, complaints and expenses." /></a>
+
+[1Stay PMS](https://pms.1stay.in) is the property management software behind 1Stay. Owners track beds, tenants, bills, complaints, notices, food and expenses in one place, with KYC through Aadhaar and DigiLocker, automated rent billing and QR gate entry.
 
 ## Engineering at IG Defence, formerly IG Drones
 
