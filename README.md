@@ -10,7 +10,7 @@ Before that I led engineering at IG Drones, where I went from intern to team lea
 
 <a href="https://1stay.in"><img src="assets/1stay.svg" width="100%" alt="1Stay. Rent rooms, PGs and flats straight from the owner." /></a>
 <a href="https://wapsyn.com"><img src="assets/wapsyn.svg" width="49%" alt="Wapsyn. WhatsApp, Instagram and Messenger in one inbox." /></a>
-<a href="https://ipoup.in"><img src="assets/ipoup.svg" width="49%" align="right" alt="IPOup, built and run alongside my work at 1Stay." /></a>
+<a href="https://ipoup.in"><img src="assets/ipoup.svg" width="49%" alt="IPOup, built and run alongside my work at 1Stay." /></a>
 
 ## What I've shipped
 
