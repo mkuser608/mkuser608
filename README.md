@@ -1,35 +1,36 @@
-<img src="assets/hero.svg" width="100%" alt="Mukesh Kumar Mandal. Product engineer at 1Stay. Founder of Wapsyn and IPOup." />
+<img src="assets/hero.svg" width="100%" alt="Mukesh Kumar Mandal. Founder of 1Stay, Wapsyn, mylocalon and IPOup." />
 
-I build products end to end, from architecture to release. At 1Stay I work on the property management platform: owner, staff and tenant apps, KYC through Aadhaar and DigiLocker, automated rent billing, and QR gate entry.
+I'm Mukesh Kumar Mandal, a founder and software engineer in Ranchi, India. I started [1Stay](https://1stay.in), [Wapsyn](https://wapsyn.com), [mylocalon](https://mylocalon.com) and [IPOup](https://ipoup.in), and I write the software behind them, from architecture to release. Before this I led a software team at [IG Defence](https://igdefence.com), formerly IG Drones.
 
-Before that I led engineering at IG Drones, where I went from intern to team lead in under two years. I'm based in Ranchi, India.
+[Email](mailto:mkuser608@gmail.com) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/mukimondal/) &nbsp;&nbsp; [Instagram](https://www.instagram.com/verified_mkm/) &nbsp;&nbsp; [X](https://x.com/mukimondal)
 
-[Email](mailto:mkuser608@gmail.com) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/mukimondal/) &nbsp;&nbsp; [Instagram](https://www.instagram.com/verified_mkm/)
+## Companies I've founded
 
-## What I'm building
+<a href="https://1stay.in"><img src="assets/1stay.svg" width="50%" alt="1Stay. Rent rooms, PGs and flats straight from the owner, with no brokerage." /></a><a href="https://wapsyn.com"><img src="assets/wapsyn.svg" width="50%" alt="Wapsyn. WhatsApp, Instagram and Messenger chats in one inbox." /></a>
+<a href="https://mylocalon.com"><img src="assets/mylocalon.svg" width="50%" alt="mylocalon. Open source tunnels that put your localhost on a public HTTPS URL." /></a><a href="https://ipoup.in"><img src="assets/ipoup.svg" width="50%" alt="IPOup. Helps investors in India research and follow new IPOs." /></a>
 
-<a href="https://1stay.in"><img src="assets/1stay.svg" width="100%" alt="1Stay. Rent rooms, PGs and flats straight from the owner." /></a>
-<a href="https://wapsyn.com"><img src="assets/wapsyn.svg" width="49%" alt="Wapsyn. WhatsApp, Instagram and Messenger in one inbox." /></a>
-<a href="https://ipoup.in"><img src="assets/ipoup.svg" width="49%" alt="IPOup, built and run alongside my work at 1Stay." /></a>
+1Stay is a rental platform for rooms, PGs and flats, and it also runs the building once people move in: owner, staff and tenant apps, KYC through Aadhaar and DigiLocker, automated rent billing, and QR gate entry. It was nominated for Startup Jharkhand's [Rising 25](https://startupjharkhand.org/rising25/).
 
-## What I've shipped
+## Engineering at IG Defence, formerly IG Drones
 
-<img src="assets/work.svg" width="100%" alt="An AI traffic control system used by 1.5 million people, with delays down 40%. Operation Sindoor, real-time drone surveillance. Led 10 engineers across five projects. One product shipped solo on Android, iOS and web." />
+<a href="https://igdefence.com"><img src="assets/work.svg" width="100%" alt="IG Defence, formerly IG Drones. Software team lead, from intern in under two years. AI traffic control used by 1.5 million people, with delays down 40%. Real-time drone surveillance for Operation Sindoor. Led 10 engineers across five projects. Work taught as case studies at IITs and IIMs." /></a>
 
-The traffic system and Operation Sindoor were both recognised by the National Informatics Centre and are taught as case studies at IITs and IIMs. The traffic system also drew the attention of the Chief Minister of Odisha and the Odisha Police. IG Drones named me Best Employee of the Year.
+I led 10 engineers across five projects, including an AI traffic control system used by 1.5 million people and real-time drone surveillance for Operation Sindoor. The traffic system drew the attention of the Chief Minister of Odisha and the Odisha Police. I was also named Best Employee of the Year.
 
-## What I work with
+## Open source projects
 
-<table>
-<tr><td><b>Languages</b></td><td>Java, TypeScript, JavaScript, Python</td></tr>
-<tr><td><b>Backend</b></td><td>Spring Boot, Node.js, Express</td></tr>
-<tr><td><b>Frontend</b></td><td>React</td></tr>
-<tr><td><b>Data</b></td><td>PostgreSQL, MySQL, Redis</td></tr>
-<tr><td><b>Cloud and delivery</b></td><td>AWS, Azure, Docker, Jenkins, GitLab</td></tr>
-</table>
+| Project | What it does |
+| :-- | :-- |
+| [SEO, GEO and AEO Master Skills](https://github.com/mkuser608/SEO-GEO-AEO-Master-skills) | Ten skills that teach an AI agent to audit, fix and monitor search visibility |
+| [@wapsyn/sdk](https://www.npmjs.com/package/@wapsyn/sdk) | Official TypeScript SDK for the Wapsyn API |
+| [mylocalon](https://www.npmjs.com/package/mylocalon) | One command to give your local app a public URL |
 
-B.Tech, BIT Sindri, CGPA 9.0
+## Tech stack
 
-## Work with me
+<img src="assets/stack.svg" width="100%" alt="Java, TypeScript, JavaScript, Python, Spring Boot, Node.js, Express, React, Next.js, Flutter, PostgreSQL, MySQL, Redis, AWS, Azure, Docker, Jenkins and GitLab" />
+
+I work in Java and Spring Boot, and in TypeScript with Node.js, React and Next.js. I build mobile apps in Flutter, store data in PostgreSQL, MySQL and Redis, and deploy with Docker on AWS and Azure. I have a B.Tech from BIT Sindri, with a CGPA of 9.0.
+
+## Contact
 
 I'm happy to talk about product, engineering or freelance work. The quickest way to reach me is [mkuser608@gmail.com](mailto:mkuser608@gmail.com).
