@@ -2,7 +2,7 @@
 
 I'm Mukesh Kumar Mandal, a founder and software engineer in Ranchi, India. I started [1Stay](https://1stay.in), [Wapsyn](https://wapsyn.com), [mylocalon](https://mylocalon.com) and [IPOup](https://ipoup.in), and I write the software behind them, from architecture to release. Before this I led a software team at [IG Defence](https://igdefence.com), formerly IG Drones.
 
-[Email](mailto:mkuser608@gmail.com) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/mukimondal/) &nbsp;&nbsp; [Instagram](https://www.instagram.com/verified_mkm/) &nbsp;&nbsp; [X](https://x.com/mukimondal)
+[Email](mailto:mkuser608@gmail.com) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/mukimondal/) &nbsp;&nbsp; [Instagram](https://www.instagram.com/verified_mkm/) &nbsp;&nbsp; [Facebook](https://www.facebook.com/mkuser606/) &nbsp;&nbsp; [X](https://x.com/mukimondal)
 
 ## Companies I've founded
 
